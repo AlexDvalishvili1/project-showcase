@@ -2,7 +2,7 @@
 
 **Multilingual vocational training and certificate platform**
 
-Initial development: January-February 2026. Ongoing maintenance.
+Initial development: January–February 2026. Ongoing maintenance.
 
 ## Problem
 
@@ -17,6 +17,6 @@ Our family-run training center needs a consistent way to present professional pr
 
 **Stack:** Next.js, React, TypeScript, MongoDB, Mongoose, next-intl, Tailwind CSS and PDFKit.
 
-[Public website](https://www.profcenter.ge/) � [Portfolio case study](https://www.alexdvalishvili.com/en/work/professional-training-employment-center)
+[Public website](https://www.profcenter.ge/) · [Portfolio case study](https://www.alexdvalishvili.com/en/work/professional-training-employment-center)
 
 The administrative application, personal records and source code remain private.
