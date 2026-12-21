@@ -1,10 +1,10 @@
 # Selected projects
 
-**Alex (Aleksandre) Dvalishvili � Full-Stack Developer � Kutaisi, Georgia**
+**Alex (Aleksandre) Dvalishvili · Full-Stack Developer · Kutaisi, Georgia**
 
 A selection of real-world applications I have designed, built and maintained. Each case study explains the business problem, my contribution and the technology involved. The live applications and portfolio case studies are linked below.
 
-[Portfolio](https://www.alexdvalishvili.com/en) � [LinkedIn](https://www.linkedin.com/in/alex-dvalishvili/)
+[Portfolio](https://www.alexdvalishvili.com/en) · [LinkedIn](https://www.linkedin.com/in/alex-dvalishvili/)
 
 | Project | Type | Case study |
 | --- | --- | --- |
