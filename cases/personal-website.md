@@ -15,4 +15,4 @@ Present my professional background, services and project case studies in English
 
 **Stack:** Next.js, React, TypeScript, Tailwind CSS and Motion. Deployed on Vercel.
 
-[Website](https://www.alexdvalishvili.com/en) � [About](https://www.alexdvalishvili.com/en/about)
+[Website](https://www.alexdvalishvili.com/en) · [About](https://www.alexdvalishvili.com/en/about)
